@@ -26,7 +26,7 @@ Le détail fait foi dans [docs/REGLES_METIER.md](docs/REGLES_METIER.md). **Avant
 - Contenus générés : suggestions de profil dans `scripts/profile-suggestions/`, guide dans `scripts/guide/content.mjs` ; modifier la source, puis lancer le `generate.mjs` voisin.
 
 **Collections, formats de données et entrées** (numéros des règles détaillées)
-- 1-2, 7. Une collection contient de 1 à 24 formats de données, chacun avec une couleur pastel unique dans la collection. La supprimer retire ses entrées. Les anciennes collections ont un format de données général.
+- 1-2, 7. Une collection contient de 1 à 24 formats de données, chacun avec une couleur pastel unique dans la collection ou sans couleur (T60). La supprimer retire ses entrées. Les anciennes collections ont un format de données général.
 - 3. Un format de données a de 1 à 30 champs aux noms uniques (sans casse). Durées stockées en secondes ; pièces jointes : 2 MiB par fichier, 8 MiB par entrée ; champs obligatoires contrôlés par l'API.
 - 4-5. Une entrée suit un seul format de données, qui ne change plus, et remplit au moins un champ. Elle reprend sa couleur, montre ses dates et se copie en texte lisible.
 - 6. Lignes d'entrée fines, 3 valeurs au plus, pagination par l'API ; le contenu complet reste accessible.
@@ -42,7 +42,7 @@ Le détail fait foi dans [docs/REGLES_METIER.md](docs/REGLES_METIER.md). **Avant
 - Permettre aux novices de commencer avec un champ ; garder les choix avancés progressifs et masquer le jargon technique (ex. « objet-variable ») derrière des libellés naturels. Fournir interface, erreurs et dates en anglais et français ; accepter la virgule décimale française et normaliser le stockage.
 - Séparer **format de données** (structure et couleur), **entrée** (valeurs) et vue, règle ou action (exploitation).
 
-## Direction et état de livraison (T01 à T32 et T34 à T59 livrés ; T33 reportée à la version 2)
+## Direction et état de livraison (T01 à T32 et T34 à T60 livrés ; T33 reportée à la version 2)
 
 Garder la collection comme conteneur unique. Les objets et objets-variables appartiennent d'abord à une collection ; leur copie, partage ou déplacement vers une autre collection, comme celui d'un format de données, exige un choix explicite de la cible. Ne pas créer de « types de collection » permanents ni promettre de conformité légale, médicale, fiscale ou industrielle.
 
