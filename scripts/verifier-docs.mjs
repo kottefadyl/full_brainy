@@ -3,7 +3,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
-const documents = ['AGENTS.md', 'README.md', 'COLLECTIONS_DIRECTION.md', 'ROADMAP_BRAINY.md'].map((name) => join(root, name));
+const documents = ['AGENTS.md', '.agents/skills/brainy-livraison/SKILL.md', 'README.md', 'COLLECTIONS_DIRECTION.md', 'ROADMAP_BRAINY.md'].map((name) => join(root, name));
 function collect(folder) {
   for (const item of readdirSync(folder, { withFileTypes: true })) {
     const path = join(folder, item.name);

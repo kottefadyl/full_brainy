@@ -1,0 +1,6 @@
+interface:
+  display_name: Brainy Livraison
+  short_description: Contrôler, documenter et commiter une tâche Brainy
+  default_prompt: Utilise $brainy-livraison pour terminer cette tâche Brainy.
+policy:
+  allow_implicit_invocation: true
